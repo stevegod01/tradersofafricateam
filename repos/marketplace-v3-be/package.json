@@ -62,7 +62,7 @@
     "mysql2": "3.24.3",
     "postmark": "^4.0.5",
     "reflect-metadata": "^0.2.2",
-    "typeorm": "^0.3.31",
+    "typeorm": "^1.1.4",
     "zod": "^3.23.8"
   },
   "devDependencies": {
